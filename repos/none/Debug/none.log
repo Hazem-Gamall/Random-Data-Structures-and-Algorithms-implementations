@@ -1,0 +1,3 @@
+﻿  none.cpp
+C:\Users\zemog\source\repos\none\none.cpp(24,30): warning C4101: 'er': unreferenced local variable
+  none.vcxproj -> C:\Users\zemog\source\repos\none\Debug\none.exe

@@ -1,0 +1,12 @@
+﻿  rollingHash.cpp
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(13,11): warning C4244: 'return': conversion from '__int64' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(26,14): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(30,14): warning C4244: 'return': conversion from 'double' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(115,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(117,21): warning C4244: 'argument': conversion from 'll' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(122,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(124,25): warning C4244: 'argument': conversion from 'll' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(127,21): warning C4244: 'argument': conversion from 'll' to 'int', possible loss of data
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(154,20): warning C4018: '<': signed/unsigned mismatch
+C:\Users\zemog\source\repos\rollingHash\rollingHash.cpp(156,21): warning C4018: '<': signed/unsigned mismatch
+  rollingHash.vcxproj -> C:\Users\zemog\source\repos\rollingHash\Debug\rollingHash.exe

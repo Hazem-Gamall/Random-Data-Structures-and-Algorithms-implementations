@@ -1,0 +1,5 @@
+﻿  Source.cpp
+  test.cpp
+  Generating Code...
+C:\Users\zemog\source\repos\test\Source.cpp(29,13): warning C4390: ';': empty controlled statement found; is this the intent?
+  test.vcxproj -> C:\Users\zemog\source\repos\test\Debug\test.exe

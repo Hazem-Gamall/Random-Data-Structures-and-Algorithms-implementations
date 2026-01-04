@@ -1,0 +1,3 @@
+﻿  words.cpp
+C:\Users\zemog\source\repos\words\words.cpp(17,21): warning C4018: '<': signed/unsigned mismatch
+  words.vcxproj -> C:\Users\zemog\source\repos\words\Debug\words.exe
